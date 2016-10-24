@@ -7,6 +7,7 @@ The purpose to propose this project is to bring back the game snake. Snake game 
 # Problem #
 
 ---
+One of the problem the team may face is the short duration to complete the project. In a very short period of time, the team need to deliver a complete snake game with few interesting features. Moreover, some of the team members are not that skilful in C# programming because they are still taking the Object-Oriented Programming this semester. Thus, they may have difficulty or need more time to understand the outsource codes. 
 
 # Initial architecture #
 
