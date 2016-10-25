@@ -1,6 +1,6 @@
 # Executive Summary #
 
-The purpose to propose this project is to bring back the game snake. Snake game use to be a very popular game in the the 70s to 90s in arcades and mobile phones. The goal is to develop a very simple snake game with some enhance features such as a menu with a start, options and exit button. The duration to complete the project is in 2 iterations. In this 2 weeks the team will have to fix the basic snake game code that the team get it from GitHub and run the game. Then the team will add the enhance features into the running game. The aim of the team is to deliver the final working game at the end of the duration.   
+The purpose to propose this project is to bring back the game snake. Snake game use to be a very popular game in the the 70s to 90s in arcades and mobile phones. The goal is to develop a very simple snake game with some enhance features such as a menu with a start, options and exit button. The duration to complete the project is in 2 iterations. In this 2 weeks the team will have to create a basic snake game by using SwinwGame and run the game. Then the team will add the enhance features into the running game. The aim of the team is to deliver the final working game at the end of the duration.   
 
 ---
 
