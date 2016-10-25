@@ -30,7 +30,7 @@ constantly move throughout the play area while the player can change the directi
 keys. The snake would be able to move up, down, left or right. The fruit will randomly appear on the play area,
 and will increase the snake's length by 1 each time it's eaten. Once it's eaten, a new one will appear somewhere else. If the snake crashes into the walls of the level or into it's own long body, it will go unconscious and the game is over. A progress counter and score will be shown during game play. 
 
-## Requirements ##
+## Initial Requirements ##
 
 * The player must be able to navigate the snake on the play area
 * The snake must be growing in length, when each fruit is eaten
