@@ -53,6 +53,7 @@ and will increase the snake's length by 1 each time it's eaten. Once it's eaten,
 # Cost Estimation & Funding strategy #
 
 The cost estimation for this estimation is not much as the team will not be using much money on it. The only cost that is required in the development process is the transportation of the team for meeting ups and giving updates on latest progress. Besides, the time also one of the things that the team will need to be considered. In order to fulfill all the requirements, plenty of time are required in this project. As there are only limited time of 2 weeks, the team have to manage the time well.
+
 ---
 
 # Release plan #
