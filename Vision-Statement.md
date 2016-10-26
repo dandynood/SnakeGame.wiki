@@ -81,9 +81,17 @@ Although there are the risks above might existed that causes the project could n
 
 # Assumptions #
 
+Our target users are mainly people in their teenage years or in their childhood. It is assumed that these users have the knowledge to operate a computer in order to play the game.
+
+Other than that, another assumption that is made is that our target users for the game will be using computers that operates the Windows or Mac operating systems.
+
 ---
 
 # Software development process #
+
+For this project, agile development process is used for its development process. This game will be further developed through the process of two iterations. Every week, one or more "daily" scrum meeting will be held to set the content of work for the days up till our team's next meeting. At the end of the meeting, a meeting minute will be produced. All team members must complete all their tasks listed in the meeting minute before the next meeting to ensure that the development process is kept on track. 
+
+The game developed will be uploaded to GitHub. Any updated version of the game when the development begins will be updated on GitHub. Trello is used as our project management tool. It will be used to keep track the status of all tasks assigned to each team member. Slack will be also used as our communication tool. Discussions and exchanges of files or codes snippets will be done on slack.
 
 ---
 
