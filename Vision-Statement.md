@@ -70,10 +70,10 @@ Each iteration are expected to deliver a working version of the game or at least
 # Risks #
 There are a few risks the team might having during the development process. During the 2 week sprint, the risks might includes:
 
-* Too many projects going on at one time causing insufficient time to finish the projet completely
+* Too many projects going on at one time causing insufficient time to finish the project completely
 * Impossible schedule commitments
 * Poor control of design changes
-* Lack of certain knowledge of programming language on certain 
+* Lack of certain knowledge of programming skills and solving certain technical problems 
 * Unrealistic planning and scheduling
 * Conflicting of project priorities
 
