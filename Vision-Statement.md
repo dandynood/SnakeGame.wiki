@@ -59,7 +59,8 @@ The cost estimation for this estimation is not much as the team will not be usin
 # Release plan #
 This project will consist of two iterations
 
-Iteration 1 from 20th October to 27 October
+Iteration 1 from 20th October to 27 October  
+
 Iteration 2 from 27th October to 3rd November 
 Each iteration are expected to deliver a working version of the game or at least the working progress.
 
