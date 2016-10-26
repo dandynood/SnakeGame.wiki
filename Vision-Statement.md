@@ -93,6 +93,8 @@ For this project, Disciplined Agile Delivery (DAD) is used for its development p
 
 The game developed will be uploaded to GitHub. Any updated version of the game when the development begins will be updated on GitHub. Other than that, Trello is used as our project management tool. It will be used to keep track the status of all tasks assigned to each team member. 
 
+Ms. Fu will be our project owner for our development. She will also be the one who will bring agreement around our team's project vision.
+
 ---
 
 # Other project details #
