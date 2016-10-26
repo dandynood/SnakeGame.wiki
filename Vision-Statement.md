@@ -111,4 +111,4 @@ Slack will be used as our communication tool. Discussions and exchanges of files
 
 # Product Vision Board #
 
-![Product Vision Board](images/Product-Vision-Board.png)
+![Product Vision Board](images/Product-Vision-Board.PNG)
