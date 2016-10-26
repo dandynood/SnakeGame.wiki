@@ -89,13 +89,17 @@ Other than that, another assumption that is made is that our target users for th
 
 # Software development process #
 
-For this project, agile development process is used for its development process. This game will be further developed through the process of two iterations. Every week, one or more "daily" scrum meeting will be held to set the content of work for the days up till our team's next meeting. At the end of the meeting, a meeting minute will be produced. All team members must complete all their tasks listed in the meeting minute before the next meeting to ensure that the development process is kept on track. 
+For this project, agile development process is used for its development process. This game will be further developed through the process of two iterations. Every week, one or more "daily" scrum meeting will be held to set the content of work for the days up till our team's next meeting. At the end of the meeting, a meeting minute will be produced. All team members will complete all their tasks listed in the meeting minute before the next meeting to ensure that the development process is kept on track. 
 
-The game developed will be uploaded to GitHub. Any updated version of the game when the development begins will be updated on GitHub. Trello is used as our project management tool. It will be used to keep track the status of all tasks assigned to each team member. Slack will be also used as our communication tool. Discussions and exchanges of files or codes snippets will be done on slack.
-
+The game developed will be uploaded to GitHub. Any updated version of the game when the development begins will be updated on GitHub. Other than that, Trello is used as our project management tool. It will be used to keep track the status of all tasks assigned to each team member. 
 ---
 
 # Other project details #
+## Team Makeup ##
+There are no predetermined roles in our team. Our team will be cross functional in our roles as team leader and team members. All opinions of all team members are considered before making a decision during discussions. 
+
+## Communication Plans ##
+Slack will be used as our communication tool. Discussions and exchanges of files or codes snippets will be done on slack.
 
 
 ---
