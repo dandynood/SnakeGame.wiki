@@ -51,14 +51,28 @@ and will increase the snake's length by 1 each time it's eaten. Once it's eaten,
 ---
 
 # Cost Estimation & Funding strategy #
-
+The cost estimation for this estimation is not much as the team will not be using much money on it. The only cost that is required in the development process is the transportation of the team for meeting ups and giving updates on latest progress. Besides, the time also one of the things that the team will need to be considered. In order to fulfill all the requirements, plenty of time are required in this project. As there are only limited time of 2 weeks, the team have to manage the time well.
 ---
 
 # Release plan #
+This project will consist of two iterations
 
+Iteration 1 from 20th October to 27 October
+Iteration 2 from 27th October to 3rd November 
+Each iteration are expected to deliver a working version of the game or at least the working progress.
 ---
 
 # Risks #
+There are a few risks the team might having during the development process. During the 2 week sprint, the risks might includes:
+
+* Too many projects going on at one time causing insufficient time to finish the projet completely
+* Impossible schedule commitments
+* Poor control of design changes
+* Lack of certain knowledge of programming language on certain 
+* Unrealistic planning and scheduling
+* Conflicting of project priorities
+
+Although there are the risks above might existed that causes the project could not complete on time, the team shall also tried the best to do complete it as much as possible and show the working program and features to the project owner.
 
 ---
 
