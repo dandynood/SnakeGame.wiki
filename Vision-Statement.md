@@ -106,3 +106,7 @@ Slack will be used as our communication tool. Discussions and exchanges of files
 
 
 ---
+
+# Product Vision Board #
+
+![](wiki/images/Product-Vision-Board.png)
