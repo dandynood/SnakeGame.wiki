@@ -59,8 +59,10 @@ The cost estimation for this estimation is not much as the team will not be usin
 # Release plan #
 This project will consist of two iterations
 
-Iteration 1 from 20th October to 27 October
-Iteration 2 from 27th October to 3rd November 
+Iteration 1 from 20th October to 27 October  
+
+Iteration 2 from 27th October to 3rd November  
+ 
 Each iteration are expected to deliver a working version of the game or at least the working progress.
 
 ---
@@ -68,10 +70,10 @@ Each iteration are expected to deliver a working version of the game or at least
 # Risks #
 There are a few risks the team might having during the development process. During the 2 week sprint, the risks might includes:
 
-* Too many projects going on at one time causing insufficient time to finish the projet completely
+* Too many projects going on at one time causing insufficient time to finish the project completely
 * Impossible schedule commitments
 * Poor control of design changes
-* Lack of certain knowledge of programming language on certain 
+* Lack of certain knowledge of programming skills and solving certain technical problems 
 * Unrealistic planning and scheduling
 * Conflicting of project priorities
 
@@ -109,4 +111,4 @@ Slack will be used as our communication tool. Discussions and exchanges of files
 
 # Product Vision Board #
 
-![](wiki/images/Product-Vision-Board.png)
+![Product Vision Board](images/Product-Vision-Board.PNG)
